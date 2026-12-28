@@ -17,7 +17,7 @@ const EXPERIENCES = [
     id: 2,
     company: "ExpertInAsia Private Limited",
     role: "MERN Stack / Frontend Developer",
-    duration: "Jul 2022 - Aug 2025",
+    duration: "Jul 2024 - Aug 2025",
     description: [
       "Built high-traffic web apps using Next.js & React, boosting performance scores by 35%.",
       "Architected Micro Frontend solutions via Webpack Module Federation for independent deployments.",

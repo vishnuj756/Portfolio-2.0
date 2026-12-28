@@ -65,7 +65,7 @@ const Hero = () => {
             <div className="space-y-4">
               <h1 className="font-black leading-tight">
                 <span className="block text-gray-400 dark:text-gray-600 text-2xl sm:text-3xl lg:text-4xl font-light mb-2">Hey there! I'm</span>
-                <span className="block whitespace-nowrap text-4xl sm:text-5xl lg:text-6xl xl:text-7xl">Vishal Sivhare</span>
+                <span className="block whitespace-nowrap text-4xl sm:text-5xl lg:text-6xl xl:text-7xl">Vishal Shivhare</span>
               </h1>
 
               <div className="flex items-center justify-center lg:justify-start gap-3 text-2xl sm:text-3xl lg:text-4xl font-bold">

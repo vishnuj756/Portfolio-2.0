@@ -46,7 +46,7 @@ const About = () => {
           </div>
 
           <div className="space-y-3 md:space-y-6">
-            <h3 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">I'm Vishal Sivhare, a <span className="text-gradient">MERN Stack Developer</span></h3>
+            <h3 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">I'm Vishal Shivhare, a <span className="text-gradient">MERN Stack Developer</span></h3>
             <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">With <strong>3 years of hands-on experience</strong> in full-stack web development, I specialize in building scalable, production-ready applications using MongoDB, Express.js, React.js, and Node.js.</p>
             <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">I've worked across EdTech, FinTech, and SaaS domains — delivering clean code, optimized performance, and intuitive user experiences that make an impact.</p>
 

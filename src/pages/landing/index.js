@@ -32,9 +32,9 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Vishal Sivhare | MERN Stack Developer"
-        description="Welcome to Vishal Sivhare's portfolio website. Explore my projects, skills, and services as a MERN Stack Developer."
-        keywords="Vishal Sivhare, portfolio, MERN stack developer, React developer, Node.js"
+        title="Vishal Shivhare | MERN Stack Developer"
+        description="Welcome to Vishal Shivhare's portfolio website. Explore my projects, skills, and services as a MERN Stack Developer."
+        keywords="Vishal Shivhare, portfolio, MERN stack developer, React developer, Node.js"
         image="https://vishalshivhare.netlify.app/assests/images/hero-img.jpg"
       />
       
@@ -51,7 +51,6 @@ export default function Home() {
         <About />
         <Suspense fallback={<div className="h-32 flex items-center justify-center text-gray-500">Loading...</div>}>
           <Services />
-          <Experience />
           <Education />
           <Projects />
           <Testimonials />

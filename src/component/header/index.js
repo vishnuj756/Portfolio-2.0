@@ -69,7 +69,7 @@ const Header = () => {
                 <span className="text-2xl font-black text-white">VS</span>
               </div>
               <div className="hidden xl:block">
-                <div className="text-xl font-black text-gray-900 dark:text-white group-hover:text-gradient transition-all">Vishal Sivhare</div>
+                <div className="text-xl font-black text-gray-900 dark:text-white group-hover:text-gradient transition-all">Vishal Shivhare</div>
                 <div className="text-xs text-gray-600 dark:text-gray-400">MERN Stack Developer</div>
               </div>
             </a>
@@ -126,7 +126,7 @@ const Header = () => {
                   <span className="text-2xl font-black text-white">VS</span>
                 </div>
                 <div>
-                  <div className="text-xl font-black text-gray-900 dark:text-white">Vishal Sivhare</div>
+                  <div className="text-xl font-black text-gray-900 dark:text-white">Vishal Shivhare</div>
                   <div className="text-xs text-gray-600 dark:text-gray-400">MERN Stack Developer</div>
                 </div>
               </a>

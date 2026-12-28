@@ -41,7 +41,7 @@ const Seo = ({
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
       <meta name="robots" content="index, follow" />
-      <meta name="author" content="Vishal Sivhare" />
+      <meta name="author" content="Vishal Shivhare" />
       <link rel="canonical" href={canonicalUrl} />
       {/* signal language for crawlers */}
       <link rel="alternate" href={canonicalUrl} hreflang={hreflang || "en"} />
