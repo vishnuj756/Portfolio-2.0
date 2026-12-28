@@ -4,7 +4,6 @@ import About from "../../component/about";
 import Seo from "../../component/seo";
 
 const Services = lazy(() => import("../../component/services"));
-const Experience = lazy(() => import("../../component/experience"));
 const Education = lazy(() => import("../../component/education"));
 const Projects = lazy(() => import("../../component/projects"));
 const Testimonials = lazy(() => import("../../component/testimonials"));
